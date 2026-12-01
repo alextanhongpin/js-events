@@ -1,0 +1,8 @@
+# Generated
+site/
+review/
+# Returned reviewer files hold names
+review-answers/
+# Local tooling
+.claude/
+.DS_Store

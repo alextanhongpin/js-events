@@ -1,0 +1,116 @@
+{
+  "languages": {
+    "Malay": { "code": "ms", "signs": "all" },
+    "Chinese": { "code": "zh-Hans", "signs": "all" },
+    "Tamil": { "code": "ta", "signs": ["tray-return-sign.svg"] },
+    "Japanese": { "code": "ja", "signs": "all" },
+    "Korean": { "code": "ko", "signs": [] },
+    "Arabic": { "code": "ar", "signs": [] }
+  },
+  "safety": ["07"],
+  "doubts": {
+    "Malay": {
+      "masin": "“Masin” means salty. Is there a natural word for savoury here?",
+      "Kekacang pokok": "Is this understood as tree nuts, or is naming them (badam, gajus, walnut) safer?",
+      "Alahan": "Is “alahan” or “alergi” clearer on a sign?",
+      "cangkung": "Is this natural on a toilet door?"
+    },
+    "Chinese": {
+      "酒精": "On a food card, is 酒 or 含酒精 clearer?",
+      "休息": "Does this clearly read as closed, rather than resting?",
+      "麸质": "Is this term understood by shop staff here?",
+      "收费": "Does this read as a fee for using the toilet?"
+    },
+    "Tamil": {
+      "தட்டுகளை": "This may mean plates. Is there a clear word for tray?",
+      "ஆர்டர்": "Is the borrowed word natural here?",
+      "இனிப்பு": "Is the word used for savoury right, or does it only mean salty?"
+    },
+    "Japanese": {
+      "準備中": "Used for “closed”. Does it read as closed for the day, or opening soon?",
+      "お店で": "On the how-it-works card this is meant as “at the stall”. Is it clear?",
+      "塩味": "Is this natural for savoury?",
+      "微量混入": "Safety text on the allergy card. Is it plain enough, and polite?"
+    },
+    "Korean": {
+      "쪼그려": "Is this natural on a toilet door, or is 화변기 clearer?",
+      "짭짤한": "Is this natural for savoury?"
+    },
+    "Arabic": {
+      "عربي": "Used for “squat toilet”. Could it confuse or offend? What would a traveller expect?",
+      "حار": "Could this be read as hot temperature instead of spicy?",
+      "سفري": "Understood by visitors from your country as takeaway?"
+    }
+  },
+  "questions": [
+    { "who": "Food-safety trainer", "stop": true, "pattern": "07", "items": [
+      "Is the advice on hidden ingredients correct, and is anything dangerous missing?",
+      "Are the three answers (contains it; traces, do not eat with an allergy; not sure, do not eat) right for a small shared kitchen?",
+      "Is the advice on shared fryers, tools and starting a dish fresh enough?",
+      "Is “If someone reacts” correct? Confirm 995 (Singapore) and 999 (Malaysia).",
+      "Is the soft-cooked egg wording in pattern 10 right?"
+    ] },
+    { "who": "Singapore Food Agency", "stop": true, "pattern": "07", "items": [
+      "What is the current official list of allergens to declare? Our card has 15 items and is not based on it.",
+      "Is it right that sellers of non-prepacked food should give allergen information on request?",
+      "Does repacking a product at a shop make it prepacked, and what must the label show?",
+      "Where halal and non-halal food is served, must there be two tray return racks or a central point? (Pattern 11)"
+    ] },
+    { "who": "Ministry of Health Malaysia", "stop": true, "pattern": "07", "items": [
+      "Do restaurants and stalls have to give allergen information? We found no rule either way.",
+      "What is the current allergen list?"
+    ] },
+    { "who": "JAKIM or the state religious department", "stop": true, "pattern": "07", "items": [
+      "May an uncertified eatery in this state display “no pork, no lard”, “pork-free” or “Muslim-friendly”? The reports we read cover Selangor.",
+      "What may an uncertified eatery say when asked about ingredients?",
+      "How must a certificate be displayed?",
+      "Is a visitor guide like ours worded acceptably?"
+    ] },
+    { "who": "MUIS, Singapore", "stop": true, "pattern": "07", "items": [
+      "What may an uncertified business say about its ingredients?",
+      "May a Muslim-owned, uncertified business say that it is Muslim-owned?",
+      "Is our summary of your training slides and consumer page fair?"
+    ] },
+    { "who": "Local council, Malaysia", "stop": true, "pattern": "01", "items": [
+      "What are the signboard language and size rules here? Do they cover menus, posters, tray signs and counter cards, or only signboards?",
+      "Which signs need a permit, as well as the business licence?",
+      "May a queue or a stand use the pavement? (Pattern 2)",
+      "What toilet standard applies to licence renewal now, and to which premises? (Pattern 12)",
+      "Is there any rule or trial on returning trays? (Pattern 11)"
+    ] },
+    { "who": "KPDN, Malaysia", "stop": false, "pattern": "05", "items": [
+      "Must every extra charge be on the displayed menu, and in Malay?",
+      "How should a service charge be shown?"
+    ] },
+    { "who": "IRAS, Singapore", "stop": false, "pattern": "05", "items": [
+      "Is our wording on showing prices before GST with a genuine service charge correct?",
+      "Do takeaway prices differ?"
+    ] },
+    { "who": "NEA, Singapore", "stop": false, "pattern": "11", "items": [
+      "Are the tray-return rules, dates and penalties in pattern 11 still current?",
+      "What should a diner do when the rack is full?"
+    ] },
+    { "who": "Bank or QR provider (PayNet, SGQR)", "stop": false, "pattern": "09", "items": [
+      "Which foreign wallets work on this QR today, and on what date was that confirmed?",
+      "Does the merchant need to switch anything on?",
+      "What are the fees, limits and settlement times, and may a surcharge be added?",
+      "How should staff confirm that a foreign payment succeeded?"
+    ] },
+    { "who": "Cultural readers", "stop": true, "pattern": "10", "items": [
+      "Pattern 8: are the notes on thumbs, right hands, the number four and silence accurate and respectful?",
+      "Pattern 10: are the kaya toast, banana leaf and other rituals described as people practise them?",
+      "Pattern 6: is “songkok” described fairly?",
+      "Do the “What visitors already know” tables describe systems without stereotyping people?",
+      "Is chope described fairly? (Pattern 3)"
+    ] },
+    { "who": "Hawker and kopitiam operators", "stop": false, "pattern": "05", "items": [
+      "Are the kopi and teh terms right for this stall and town?",
+      "Are the steps in pattern 3 real?",
+      "Would you put these signs up? What would you change?"
+    ] },
+    { "who": "Accessibility reviewer", "stop": false, "pattern": "12", "items": [
+      "Are the notes on step-free access, seated reach and colour enough?",
+      "Try the website with a keyboard and a screen reader. What fails?"
+    ] }
+  ]
+}

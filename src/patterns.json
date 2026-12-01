@@ -1,0 +1,23 @@
+{
+  "siteName": "First Time Here",
+  "stages": {
+    "arrive": "Notice and enter",
+    "choose": "Choose",
+    "pay": "Order and pay",
+    "stay": "Eat, clean up, leave"
+  },
+  "patterns": [
+    {"n":1,"stage":"arrive","name":"One-glance shopfront","short":"Front","x":470,"y":712,"file":"01-one-glance-shopfront","problem":"Passers-by can't tell what you sell, the price, or if you are open.","ask":"From across the street, can a stranger tell what you sell, roughly what it costs, and whether you are open?","fix":"Put one hero item, one price and an open sign where the street can see them."},
+    {"n":2,"stage":"arrive","name":"Clear path and queue","short":"Queue","x":300,"y":632,"file":"02-clear-path-and-queue","problem":"People block the door or join the wrong line.","ask":"Can a newcomer see where to walk and where the line starts?","fix":"Tape a line on the floor and add one “queue here” sign."},
+    {"n":3,"stage":"arrive","name":"“How this place works” card","short":"How-to","x":160,"y":590,"file":"03-how-this-place-works","problem":"Visitors don't know whether to sit, order or pay first.","ask":"Does something at the entrance show whether to sit, order or pay first?","fix":"Write the steps in order on one card by the door."},
+    {"n":4,"stage":"choose","name":"Hero display","short":"Display","x":92,"y":500,"file":"04-hero-display","problem":"Too many items compete, and the best seller is hidden.","ask":"Is your best seller the first thing people see?","fix":"Move it to eye level and give it clear space."},
+    {"n":5,"stage":"choose","name":"Pointable menu","short":"Menu","x":92,"y":425,"file":"05-pointable-menu","problem":"Ordering needs speech.","ask":"Can someone order without saying a word, by pointing at a number?","fix":"Number your dishes and put one copy flat on the counter."},
+    {"n":6,"stage":"choose","name":"Describe, don't just translate","short":"Names","x":92,"y":350,"file":"06-describe-dont-just-translate","problem":"“Carrot cake” misleads. Visitors need ingredients and taste.","ask":"Does each dish say what it is, as well as its name?","fix":"Add one plain line: main ingredient, how it's cooked, how spicy."},
+    {"n":7,"stage":"choose","name":"Diet and allergy marks","short":"Diet","x":92,"y":275,"file":"07-diet-and-allergy-marks","withhold":["Sample wording"],"withholdImage":true,"problem":"Pork, peanut, shellfish and alcohol are often hidden in a dish.","ask":"Can staff check a written list of what is in each dish, and say “not sure” when they don't know?","fix":"List what goes into your three best sellers from the packets, and date it."},
+    {"n":8,"stage":"pay","name":"Point, count, confirm","short":"Order","x":92,"y":200,"file":"08-point-count-confirm","problem":"Wrong orders, and custom requests that are hard to explain.","ask":"Do staff confirm the order in a way that needs no shared language?","fix":"Repeat the order back by pointing at each number and showing fingers."},
+    {"n":9,"stage":"pay","name":"Payment before the queue","short":"Pay","x":92,"y":125,"file":"09-payment-before-the-queue","problem":"Visitors reach the till and find their card or app fails.","ask":"Can people see which payments you accept before they queue?","fix":"Move the payment sign to the start of the line."},
+    {"n":10,"stage":"stay","name":"Teach one small ritual","short":"Ritual","x":380,"y":268,"file":"10-teach-one-small-ritual","problem":"Visitors miss how to eat, mix, taste or use the item.","ask":"Does something show a visitor how to eat or use what they bought?","fix":"Choose one dish and draw how to eat it in three steps."},
+    {"n":11,"stage":"stay","name":"Obvious tray return","short":"Trays","x":512,"y":540,"file":"11-obvious-tray-return","problem":"Trays stay on tables or go to the wrong rack.","ask":"From the furthest table, can you see where trays go and which rack is which?","fix":"Sit at the furthest table. If you can't see the rack, move it or add an arrow."},
+    {"n":12,"stage":"stay","name":"Toilet signs that explain","short":"Toilet","x":512,"y":102,"file":"12-toilet-signs-that-explain","problem":"Visitors can't find it, or don't know about fees, bidets or squat toilets.","ask":"Can someone find the toilet without asking, and know what to expect?","fix":"Put an arrow at each turn, with any fee and the toilet type."}
+  ]
+}
